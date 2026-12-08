@@ -143,8 +143,8 @@ Prices are the lowest each company lists on its own site, checked 11 November 20
 | [GoodRx](https://www.goodrx.com) | Compare prescription prices and get discounts at pharmacies. | Free |
 | [Knew Health](https://www.knewhealth.com) | Medical cost-sharing membership, an alternative to health insurance. | $178+/mo |
 | [MDsave](https://www.mdsave.com) | Upfront, bundled prices for medical procedures at hospitals and clinics. | — |
-| [PeptideCompare.co](https://peptidecompare.co) | Compares what US online clinics charge for prescribed peptides and NAD+, each price read from the clinic's own page. | Free |
 | [Opolis](https://opolis.co) | Member-owned employment cooperative giving independent workers payroll and group benefits. | $97 |
+| [PeptideCompare.co](https://peptidecompare.co) | Compares what US online clinics charge for prescribed peptides and NAD+, each price read from the clinic's own page. | Free |
 | [Zion HealthShare](https://zionhealthshare.org) | Nonprofit medical cost-sharing community, an alternative to health insurance. | $114+/mo |
 
 ## Contributing
